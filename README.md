@@ -1,6 +1,18 @@
 # Insurance Risk Analytics
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/roberthasitorus/insurance-risk-analytics/blob/main/exploratory_analysis.ipynb)
+
 An actuarial-focused data analysis and predictive modeling project exploring the relationship between individual risk factors and medical insurance charges.
+
+### 1. Exploratory Data Analysis
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/roberthasitorus/insurance-risk-analytics/blob/main/exploratory_analysis.ipynb)
+
+Exploration of medical insurance charges, cost drivers, and relationships between risk factors.
+
+### 2. Risk Modeling and Evaluation
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/roberthasitorus/insurance-risk-analytics/blob/main/risk_modeling.ipynb)
+
+Predictive regression modeling, feature engineering, cross-validation, and high-cost risk assessment.
 
 ## Overview
 
