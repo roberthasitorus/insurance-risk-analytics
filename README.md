@@ -1,6 +1,3 @@
-# insurance-risk-analytics
-An actuarial analytics project exploring insurance risk prediction, statistical modeling, and premium estimation through machine learning.
-
 # Insurance Risk Analytics
 
 An actuarial-focused data analysis and predictive modeling project exploring the relationship between individual risk factors and medical insurance charges.
